@@ -186,7 +186,7 @@ function PrintScriptInerno()
 {
 echo '
     <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script> <!-- ESTA ES LA CLAVE -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
     <script src="../Scripts/Home/easing.min.js"></script>
     <script src="../Scripts/Home/owl.carousel.min.js"></script>
     <script src="../Scripts/Home/main.js"></script>
@@ -194,7 +194,91 @@ echo '
     <script src="https://cdn.datatables.net/1.13.6/js/dataTables.bootstrap5.min.js"></script>
     <script src="../Scripts/editables.js"></script>
     <script src="../Scripts/Cursos/dataTable.js"></script>
+
+    <script>
+  $(document).ready(function () {
+      $("#tablaEstudiantesBecas").DataTable({
+          language: {
+              url: "//cdn.datatables.net/plug-ins/1.13.4/i18n/es-ES.json"
+          }
+      });
+  });
+</script>
+
+    <script>
+  $(document).ready(function () {
+      $("#tablaEstadosCuentas").DataTable({
+          language: {
+              url: "//cdn.datatables.net/plug-ins/1.13.4/i18n/es-ES.json"
+          }
+      });
+  });
+</script>
+
+    <script>
+  $(document).ready(function () {
+      $("#tablaReportesFinancieros").DataTable({
+          language: {
+              url: "//cdn.datatables.net/plug-ins/1.13.4/i18n/es-ES.json"
+          }
+      });
+  });
+</script>
+
+</script>
+
+    <script>
+  $(document).ready(function () {
+      $("#tablasUsuarios").DataTable({
+          language: {
+              url: "//cdn.datatables.net/plug-ins/1.13.4/i18n/es-ES.json"
+          }
+      });
+  });
+</script>
+
+    <script>
+  $(document).ready(function () {
+      $("#tablaAvanceEstudiante").DataTable({
+          language: {
+              url: "//cdn.datatables.net/plug-ins/1.13.4/i18n/es-ES.json"
+          }
+      });
+  });
+</script>
+
+    <script>
+  $(document).ready(function () {
+      $("#tablaActualizarNotas").DataTable({
+          language: {
+              url: "//cdn.datatables.net/plug-ins/1.13.4/i18n/es-ES.json"
+          }
+      });
+  });
+</script>
+
+    <script>
+  $(document).ready(function () {
+      $("#tablaFeedback").DataTable({
+          language: {
+              url: "//cdn.datatables.net/plug-ins/1.13.4/i18n/es-ES.json"
+          }
+      });
+  });
+</script>
+
+    <script>
+  $(document).ready(function () {
+      $("#tablaMiCalificacion").DataTable({
+          language: {
+              url: "//cdn.datatables.net/plug-ins/1.13.4/i18n/es-ES.json"
+          }
+      });
+  });
+</script>
 </body>';
+
+
 
 }
 

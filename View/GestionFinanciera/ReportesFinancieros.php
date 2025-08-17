@@ -59,8 +59,8 @@ if ($generarManual) {
     <?php if (empty($reportesFiltrados)): ?>
         <p class="text-center">No hay reportes disponibles.</p>
     <?php else: ?>
-        <table class="table table-bordered table-striped">
-            <thead>
+        <table id="tablaReportesFinancieros" class="table table-bordered mt-4 text-center display">
+            <thead class="table-dark">
                 <tr>
                     <th>Nombre del Reporte</th>
                     <th>Fecha</th>

@@ -66,8 +66,8 @@ function calcularTotal($subtotal, $recargo, $impuesto) {
     <?php if ($seleccionEstudianteId && $estudianteSeleccionado): ?>
         <h3>Estado de cuenta de <?= htmlspecialchars($estudianteSeleccionado['nombre']) ?></h3>
         <?php if ($estudianteSeleccionado['pendiente']): ?>
-            <table class="table table-bordered mt-3">
-                <thead>
+        <table id="tablaEstadosCuentas" class="table table-bordered mt-4 text-center display">
+            <thead class="table-dark">
                     <tr>
                         <th>Periodo(s) Pendientes</th>
                         <th>Subtotal</th>
@@ -92,9 +92,9 @@ function calcularTotal($subtotal, $recargo, $impuesto) {
         <?php endif; ?>
 
     <?php else: ?>
-        <h3>Listado de estudiantes <?= $filtrarPendientes ? 'con pagos pendientes' : '' ?></h3>
-        <table class="table table-bordered table-striped">
-            <thead>
+
+        <table id="tablaEstadosCuentas" class="table table-bordered mt-4 text-center display">
+            <thead class="table-dark">
                 <tr>
                     <th>ID</th>
                     <th>Nombre Completo</th>

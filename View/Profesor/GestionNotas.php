@@ -58,8 +58,8 @@ if ($esProfesor && isset($_FILES['csv_file'])) {
 </select>
 
 
-<table class="table table-bordered" id="tablaNotas">
-    <thead>
+        <table id="tablaActualizarNotas" class="table table-bordered mt-4 text-center display">
+            <thead class="table-dark">
         <tr>
             <th>Estudiante</th>
             <th>Nota</th>

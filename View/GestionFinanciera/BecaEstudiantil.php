@@ -68,10 +68,8 @@ function calcularDescuento($subtotal, $porcentaje) {
         </div>
     </form>
 
-    <h2 class="mb-3">Reporte de Estudiantes Becados</h2>
-
-    <table class="table table-striped table-bordered">
-        <thead>
+        <table id="tablaEstudiantesBecas" class="table table-bordered mt-4 text-center display">
+            <thead class="table-dark">
             <tr>
                 <th>ID</th>
                 <th>Nombre Completo</th>

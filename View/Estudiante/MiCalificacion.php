@@ -69,8 +69,8 @@ $errorCarga = false;
         <?php if (count($filtradas) === 0): ?>
             <p class="text-center">No se encontraron calificaciones para los filtros seleccionados.</p>
         <?php else: ?>
-            <table class="table table-striped">
-                <thead>
+        <table id="tablaMiCalificacion" class="table table-bordered mt-4 text-center display">
+            <thead class="table-dark">
                     <tr>
                         <th>Materia</th>
                         <th>Periodo Académico</th>

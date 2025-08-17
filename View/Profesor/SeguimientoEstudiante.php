@@ -28,49 +28,63 @@ $errorCarga = false;
     <?php if ($errorCarga): ?>
         <div class="alert alert-danger">Error al cargar los datos. Por favor, inténtalo más tarde.</div>
     <?php else: ?>
+      <div class="text-center mb-4">
 
-        <div class="text-center mb-4">
-            <button class="btn btn-success" type="button" data-bs-toggle="collapse" data-bs-target="#formularioSeguimiento">
-                Crear Seguimiento
-            </button>
-        </div>
-        <div class="collapse mb-4" id="formularioSeguimiento">
-            <div class="card card-body">
-                <form method="POST" action="procesar_seguimiento.php">
-                    <div class="row g-3">
-                        <div class="col-md-6">
-                            <label for="estudiante" class="form-label">Estudiante</label>
-                            <input type="text" class="form-control" name="estudiante" id="estudiante" required>
-                        </div>
-                        <div class="col-md-6">
-                            <label for="materia" class="form-label">Materia</label>
-                            <select name="materia" id="materia" class="form-control" required>
-                                <option value="">Seleccione</option>
-                                <?php foreach ($materias as $materia): ?>
-                                    <option value="<?= htmlspecialchars($materia) ?>"><?= htmlspecialchars($materia) ?></option>
-                                <?php endforeach; ?>
-                            </select>
-                        </div>
-                        <div class="col-md-6">
-                            <label for="periodo" class="form-label">Periodo</label>
-                            <select name="periodo" id="periodo" class="form-control" required>
-                                <option value="">Seleccione</option>
-                                <?php foreach ($periodos as $periodo): ?>
-                                    <option value="<?= htmlspecialchars($periodo) ?>"><?= htmlspecialchars($periodo) ?></option>
-                                <?php endforeach; ?>
-                            </select>
-                        </div>
-                        <div class="col-md-12">
-                            <label for="comentario" class="form-label">Comentario</label>
-                            <textarea name="comentario" id="comentario" class="form-control" rows="3" required></textarea>
-                        </div>
-                        <div class="col-12 text-center">
-                            <button type="submit" class="btn btn-primary mt-2">Guardar Informe</button>
-                        </div>
-                    </div>
-                </form>
-            </div>
-        </div>
+    <button class="btn btn-success" type="button" data-bs-toggle="modal" data-bs-target="#modalSeguimiento">
+        Crear Seguimiento
+    </button>
+</div>
+
+
+<div class="modal fade" id="modalSeguimiento" tabindex="-1" aria-labelledby="modalSeguimientoLabel" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+      
+      <div class="modal-header">
+        <h5 class="modal-title" id="modalSeguimientoLabel">Nuevo Seguimiento</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+
+      <div class="modal-body">
+        <form method="POST" action="procesar_seguimiento.php" id="formSeguimiento">
+          <div class="row g-3">
+              <div class="col-md-6">
+                  <label for="estudiante" class="form-label">Estudiante</label>
+                  <input type="text" class="form-control" name="estudiante" id="estudiante" required>
+              </div>
+              <div class="col-md-6">
+                  <label for="materia" class="form-label">Materia</label>
+                  <select name="materia" id="materia" class="form-control" required>
+                      <option value="">Seleccione</option>
+                      <?php foreach ($materias as $materia): ?>
+                          <option value="<?= htmlspecialchars($materia) ?>"><?= htmlspecialchars($materia) ?></option>
+                      <?php endforeach; ?>
+                  </select>
+              </div>
+              <div class="col-md-6">
+                  <label for="periodo" class="form-label">Periodo</label>
+                  <select name="periodo" id="periodo" class="form-control" required>
+                      <option value="">Seleccione</option>
+                      <?php foreach ($periodos as $periodo): ?>
+                          <option value="<?= htmlspecialchars($periodo) ?>"><?= htmlspecialchars($periodo) ?></option>
+                      <?php endforeach; ?>
+                  </select>
+              </div>
+              <div class="col-md-12">
+                  <label for="comentario" class="form-label">Comentario</label>
+                  <textarea name="comentario" id="comentario" class="form-control" rows="3" required></textarea>
+              </div>
+          </div>
+        </form>
+      </div>
+
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancelar</button>
+        <button type="submit" class="btn btn-primary" form="formSeguimiento">Guardar Informe</button>
+      </div>
+    </div>
+  </div>
+</div>
         <form method="GET" class="row g-3 mb-4">
             <div class="col-md-6">
                 <label for="periodo" class="form-label">Periodo Académico</label>
@@ -110,8 +124,8 @@ $errorCarga = false;
         <?php if (count($filtrados) === 0): ?>
             <p class="text-center">No se encontraron informes con los filtros seleccionados.</p>
         <?php else: ?>
-            <table class="table table-striped">
-                <thead>
+        <table id="tablaAvanceEstudiante" class="table table-bordered mt-4 text-center display">
+            <thead class="table-dark">
                     <tr>
                         <th>Estudiante</th>
                         <th>Materia</th>

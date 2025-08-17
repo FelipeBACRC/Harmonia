@@ -53,8 +53,8 @@ $mensajeExito = $_GET['success'] ?? '';
     <?php if (count($feedbacks) === 0): ?>
         <p class="text-center">No hay feedback disponible.</p>
     <?php else: ?>
-        <table class="table table-bordered table-striped">
-            <thead>
+        <table id="tablaFeedback" class="table table-bordered mt-4 text-center display">
+            <thead class="table-dark">
                 <tr>
                     <th>Estudiante</th>
                     <th>Video</th>
