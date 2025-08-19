@@ -32,6 +32,18 @@ $mensajeExito = $_GET['success'] ?? '';
                 </div>
 
                 <div class="mb-3">
+                    <label for="materia" class="form-label">Grupo</label>
+                    <select id="materia" name="materia" class="form-control" required>
+                        <option value="" disabled selected>Seleccione un grupo</option>
+                        <option value="Grupo - I">Grupo - I</option>
+                        <option value="Grupo - II">Grupo - II</option>
+                        <option value="Grupo - III">Grupo - III</option>
+
+
+                    </select>
+                </div>
+
+                <div class="mb-3">
                     <label for="titulo" class="form-label">Título de la Tarea</label>
                     <input type="text" id="titulo" name="titulo" class="form-control" required>
                 </div>

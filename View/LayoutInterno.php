@@ -5,7 +5,7 @@ function PrintCssInterno()
     <meta charset="utf-8">
     <title>Charlenne Stewart Academy</title>
     <meta content="width=device-width, initial-scale=1.0" name="viewport">
-    <link rel="icon" type="image/png" sizes="16x16" href="/Images/logo-academia-png-100.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="../Img/logo-academia-png-100.png" />
     <link href="img/favicon.ico" rel="icon">
     <link rel="preconnect" href="https://fonts.gstatic.com">
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
