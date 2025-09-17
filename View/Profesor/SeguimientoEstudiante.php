@@ -61,6 +61,19 @@ $errorCarga = false;
                       <?php endforeach; ?>
                   </select>
               </div>
+
+              <div class="col-md-6">
+                    <label for="materia" class="form-label">Grupo</label>
+                    <select id="materia" name="materia" class="form-control" required>
+                        <option value="" disabled selected>Seleccione un grupo</option>
+                        <option value="Grupo - I">Grupo - I</option>
+                        <option value="Grupo - II">Grupo - II</option>
+                        <option value="Grupo - III">Grupo - III</option>
+
+
+                    </select>
+                </div>
+
               <div class="col-md-6">
                   <label for="periodo" class="form-label">Periodo</label>
                   <select name="periodo" id="periodo" class="form-control" required>
